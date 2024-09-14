@@ -1,5 +1,6 @@
 ## General
-Turns on LED connected to digital pin 2, when pressing the push button attached to digital pin 7. 
+Turns on LED connected to digital pin 2, when pressing the push button attached to digital pin 7.
+ 
 External 10 kOm pull down resistor in used between ground pin and input pin 7.
 
 - when the button is NOT pressed the input pin is pulled LOW.
