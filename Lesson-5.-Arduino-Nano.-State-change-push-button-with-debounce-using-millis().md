@@ -10,3 +10,8 @@ This number will overflow (go back to zero) after approximately 50 days.
 
 ## Circuit diagram
 ![circuit (3)](https://github.com/user-attachments/assets/956cfad7-d916-4215-a2b7-c19435ec3eda)
+
+## Button bouncing
+When we press a pushbutton or toggle switch or a micro switch, two metal parts come into contact to short the supply. But they don’t connect instantly. The metal parts connect and disconnect several times before the actual stable connection is made. The same thing happens while releasing the button. This results in the false triggering or multiple triggering like the button is pressed multiple times. Its like falling a bouncing ball from a height and it keeps bouncing on the surface, until it comes at rest.
+
+![image](https://github.com/user-attachments/assets/f7825798-00dc-44fd-b688-9d8e8d071c1b)
