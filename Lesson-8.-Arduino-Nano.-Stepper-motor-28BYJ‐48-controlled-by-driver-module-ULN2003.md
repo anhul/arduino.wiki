@@ -15,6 +15,7 @@ Controls unipolar stepper motor 28BYJ-48 using motor driver module ULN2003
 <img width="503" alt="image" src="https://github.com/user-attachments/assets/d1313dac-8be2-42c7-b5bd-52d5dac8ed69" />
 
 Motor specification
+
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/5fca6fd5-caef-45d3-b3e8-3423332b0d2f" />
 
 ## ULN2003 driver
