@@ -30,5 +30,10 @@ Motor specification
 ## Circuit diagram
 <img width="536" alt="image" src="https://github.com/user-attachments/assets/b43e43a1-0324-4263-a6be-8e5bbf45b55f" />
 
+## Links
+https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/
+https://arduinogetstarted.com/tutorials/arduino-controls-28byj-48-stepper-motor-using-uln2003-driver
+https://www.youtube.com/watch?v=0qwrnUeSpYQ
+
 
 
