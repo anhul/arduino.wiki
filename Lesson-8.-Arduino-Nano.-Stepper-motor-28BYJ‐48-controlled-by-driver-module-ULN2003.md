@@ -32,7 +32,9 @@ Motor specification
 
 ## Links
 https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/
+
 https://arduinogetstarted.com/tutorials/arduino-controls-28byj-48-stepper-motor-using-uln2003-driver
+
 https://www.youtube.com/watch?v=0qwrnUeSpYQ
 
 
