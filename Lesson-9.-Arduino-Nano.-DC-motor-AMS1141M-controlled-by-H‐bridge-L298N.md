@@ -22,6 +22,7 @@ Controls DC motor AMS1141M 5V by using H-bride L298N
 - The module usually comes with a jumper on these pins. When this jumper is in place, the motor spins at full speed. 
 
 ## Circuit diagram
+6V power supply used to control the 5V motor.
 ![image](https://github.com/user-attachments/assets/6df51d76-94dd-44ee-a264-8ec1edb6d91c)
 
 ## Links
